@@ -1,0 +1,42 @@
+/* Palawan Pawnshop Brand Colors */
+:root {
+  --green-primary:  #007236;  /* dark forest green — sidebar, primary actions */
+  --green-medium:   #007948;  /* medium green — active states, secondary buttons */
+  --green-light:    #e8f5ee;  /* light green tint — backgrounds */
+  --green-dark:     #004d24;  /* deep green — sidebar bg */
+  --gold:           #FFC808;  /* brand yellow — CTAs, highlights, active nav */
+  --gold-dark:      #e6b400;  /* darker yellow — hover */
+  --gold-light:     #fff8d6;  /* light yellow tint */
+  --red:            #E92728;  /* brand red — errors, alerts, delete */
+  --red-light:      #fde8e8;
+  --white:          #ffffff;
+  --gray-bg:        #f4f6f4;  /* page background — slight green tint */
+}
+
+/* Primary button — yellow CTA */
+.btn-primary {
+  background: var(--gold);
+  color: #1a3a1a;
+  font-weight: 600;
+}
+.btn-primary:hover { background: var(--gold-dark); }
+
+/* Secondary button — green */
+.btn-secondary {
+  background: var(--green-medium);
+  color: white;
+  font-weight: 600;
+}
+.btn-secondary:hover { background: var(--green-primary); }
+
+/* Active badge */
+.badge-active {
+  background: var(--green-light);
+  color: var(--green-primary);
+}
+
+/* Toggle on */
+.toggle-on { background: var(--green-medium); }
+
+/* Focus ring */
+.focus-brand:focus { outline: none; box-shadow: 0 0 0 2px var(--gold); }
